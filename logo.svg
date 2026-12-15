@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 250" width="250" height="250" role="img" aria-label="From 7 to Ballon d'Or">
+  <title>From 7 to Ballon d'Or</title>
+  <defs>
+    <linearGradient id="ftbGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eacf98"/>
+      <stop offset="0.5" stop-color="#c9a063"/>
+      <stop offset="1" stop-color="#ab864e"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Écu à double contour -->
+  <g fill="none" stroke="url(#ftbGold)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M103 28 68 33c-5.4.8-8.2 3.6-8.2 9v86c0 12.7 5.6 22 16.2 29.7L125 193.5l49-35.8c10.6-7.7 16.2-17 16.2-29.7V42c0-5.4-2.8-8.2-8.2-9L147 28" stroke-width="2.5"/>
+    <path d="M103 35.6 70.8 40.2c-3.6.5-5.4 2.4-5.4 6V128c0 10.9 4.6 18.6 13.7 25.3L125 185.6l45.9-32.3c9.1-6.7 13.7-14.4 13.7-25.3V46.2c0-3.6-1.8-5.5-5.4-6L147 35.6" stroke-width="1.4"/>
+  </g>
+
+  <!-- Étoile -->
+  <path d="M125 7.2c1.35 8.5 4.3 11.7 13 13.1-8.7 1.4-11.65 4.6-13 13.1-1.35-8.5-4.3-11.7-13-13.1 8.7-1.4 11.65-4.6 13-13.1Z" fill="url(#ftbGold)"/>
+
+  <text x="125" y="58.5" text-anchor="middle" font-family="'Montserrat', 'Arial Black', Arial, sans-serif" font-weight="700" font-size="14.5" letter-spacing="1.15" fill="#f4f1ea">FROM 7 TO</text>
+
+  <!-- Ballon -->
+  <g fill="none" stroke="url(#ftbGold)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="125" cy="89" r="31"/>
+    <path d="M125 78.4 135.1 85.7 131.2 97.6H118.8L114.9 85.7Z"/>
+    <path d="M125 78.4V68M115.9 59.4 125 68l9.1-8.6"/>
+    <path d="M135.1 85.7 145 82.5l5.4-11.3M150.4 71.2 145 82.5l11 6"/>
+    <path d="M131.2 97.6 137.3 106M149.8 107.7 137.3 106l-2.2 12.3"/>
+    <path d="M114.9 118.3 112.7 106M114.9 118.3 112.7 106l-12.5 1.7M112.7 106 100.2 107.7"/>
+    <path d="M114.9 85.7 105 82.5M94 88.5 105 82.5 99.6 71.2"/>
+  </g>
+
+  <!-- Le 7 trophée -->
+  <g fill="#0a0e0c" stroke="url(#ftbGold)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M103 100H165V111l-35.5 41h-21L141 111h-38Z"/>
+    <path d="M108 156h34v4.5h8l7.5 9h-65l7.5-9h8Z"/>
+  </g>
+  <rect x="110" y="162.8" width="30" height="3.8" rx="1.2" fill="url(#ftbGold)"/>
+
+  <!-- Chevron bas de l'écu -->
+  <path d="M112 173.5 125 181.5 138 173.5" fill="none" stroke="url(#ftbGold)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <text x="125" y="233" text-anchor="middle" font-family="'Montserrat', Arial, sans-serif" font-weight="300" font-size="26.5" letter-spacing="1.4" fill="url(#ftbGold)">BALLON D'OR</text>
+</svg>

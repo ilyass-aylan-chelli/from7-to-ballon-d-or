@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="48 2 154 198" width="154" height="198" role="img" aria-label="Écu From 7 to Ballon d'Or">
+  <title>From 7 to Ballon d'Or</title>
+  <defs>
+    <linearGradient id="ftbGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eacf98"/>
+      <stop offset="0.5" stop-color="#c9a063"/>
+      <stop offset="1" stop-color="#ab864e"/>
+    </linearGradient>
+  </defs>
+
+  <g fill="none" stroke="url(#ftbGold)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M103 28 68 33c-5.4.8-8.2 3.6-8.2 9v86c0 12.7 5.6 22 16.2 29.7L125 193.5l49-35.8c10.6-7.7 16.2-17 16.2-29.7V42c0-5.4-2.8-8.2-8.2-9L147 28" stroke-width="2.6"/>
+    <path d="M103 35.6 70.8 40.2c-3.6.5-5.4 2.4-5.4 6V128c0 10.9 4.6 18.6 13.7 25.3L125 185.6l45.9-32.3c9.1-6.7 13.7-14.4 13.7-25.3V46.2c0-3.6-1.8-5.5-5.4-6L147 35.6" stroke-width="1.5"/>
+  </g>
+
+  <path d="M125 7.2c1.35 8.5 4.3 11.7 13 13.1-8.7 1.4-11.65 4.6-13 13.1-1.35-8.5-4.3-11.7-13-13.1 8.7-1.4 11.65-4.6 13-13.1Z" fill="url(#ftbGold)"/>
+
+  <g fill="none" stroke="url(#ftbGold)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="125" cy="84" r="33"/>
+    <path d="M125 72.6 135.7 80.4 131.6 93H118.4L114.3 80.4Z"/>
+    <path d="M125 72.6V61.5M115.3 52.5 125 61.5l9.7-9"/>
+    <path d="M135.7 80.4 146.2 76.9l5.7-12M152.1 65.1 146.2 76.9l11.7 6.4"/>
+    <path d="M131.6 93 138.1 102M151.5 103.8 138.1 102l-2.4 13.1"/>
+    <path d="M113.3 115.1 111 102M113.3 115.1 111 102l-13.3 1.8M111 102 97.7 103.8"/>
+    <path d="M114.3 80.4 103.8 76.9 98.1 64.9M94.2 70.9 103.8 76.9l-2.5 11.8"/>
+  </g>
+
+  <g fill="#0a0e0c" stroke="url(#ftbGold)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M102 96.5h65V108l-36.5 42h-21.5L142 108h-40Z"/>
+    <path d="M108 155h34v4.5h8l7.5 9.5h-65l7.5-9.5h8Z"/>
+  </g>
+  <rect x="110" y="162.2" width="30" height="3.8" rx="1.2" fill="url(#ftbGold)"/>
+
+  <path d="M112 174 125 182 138 174" fill="none" stroke="url(#ftbGold)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

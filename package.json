@@ -1,0 +1,11 @@
+{
+  "name": "from-7-to-ballon-dor",
+  "version": "1.0.0",
+  "description": "Simulation de carrière de footballeur, de 7 ans au Ballon d'Or.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/*.test.mjs"
+  }
+}
